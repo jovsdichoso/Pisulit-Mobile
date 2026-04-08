@@ -43,3 +43,14 @@ yarn-error.*
 node_modules/
 android/build/
 ios/build/
+
+# Android
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+
+# General
+*.zip
+*.apk
+*.aab
